@@ -89,7 +89,10 @@
 			"InvPanel",
 			"InvText",
 			"DialogPanel",
-			"DialogText"
+			"DialogText",
+			"Elevator",
+			"Locker",
+			"Ghost"
 		],
 		"subfolders": []
 	},
@@ -106,14 +109,16 @@
 			"Level_0",
 			"Level_1",
 			"MainMenu",
-			"Battle"
+			"Battle",
+			"Level_2"
 		],
 		"subfolders": []
 	},
 	"eventSheets": {
 		"items": [
 			"Event Main",
-			"Event Battle"
+			"Event Battle",
+			"Event DeathScreen"
 		],
 		"subfolders": []
 	},

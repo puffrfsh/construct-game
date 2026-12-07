@@ -54,7 +54,14 @@ globalThis.DB = {
         // Баффы (длительность 3 хода)
         fermata:     { name: "Fermata",     type: "buff",   target: "single_ally",  costType: "sp",     cost: 12, buff: { atk: 1.3 } },
         staccato:    { name: "Staccato",    type: "buff",   target: "single_ally",  costType: "sp",     cost: 12, buff: { def: 1.3 } },
-        heat_riser:  { name: "Heat Riser",  type: "buff",   target: "single_ally",  costType: "sp",     cost: 24, buff: { atk: 1.6, def: 1.6 } }
+        heat_riser:  { name: "Heat Riser",  type: "buff",   target: "single_ally",  costType: "sp",     cost: 24, buff: { atk: 1.6, def: 1.6 } },
+
+        // Дебаффы (type: "debuff", цель - противник; множители < 1, длительность 3 хода)
+        debilitate:  { name: "Debilitate",  type: "debuff", target: "single_enemy", costType: "sp",     cost: 8,  buff: { atk: 0.625, def: 0.625 }, accuracy: 0.9 },
+
+        // Навыки врагов (в списке умений ГДД их нет, значения временные)
+        punch:         { name: "Punch",         type: "blunt", target: "single_enemy", power: 100, accuracy: 0.95 },        // бесплатная физ. атака
+        gigantomachia: { name: "Gigantomachia", type: "blunt", target: "all_enemies",  costType: "sp", cost: 12, power: 256, accuracy: 0.85 } // TODO: уточнить у геймдизайнера
     },
 
     // Предметы
@@ -78,7 +85,9 @@ globalThis.DB = {
         "helpless_child": {
             name: "Helpless Child",
             hp: 300,
+            sp: 30,
             canEscape: true,
+            levels: [1],
             affinities: {},
             skills: ["cleave", "dia"],
             drops: [
@@ -89,14 +98,90 @@ globalThis.DB = {
         "weakling": {
             name: "Weakling",
             hp: 350,
+            sp: 20,
             canEscape: true,
+            levels: [1],
             affinities: { occult: "vuln", holy: "null" },
-            skills: ["bash", "kouha"],
+            skills: ["punch", "kouha"],
             drops: [
-                { skillId: "bash",  chance: 0.15 },
+                { skillId: "punch", chance: 0.15 },
                 { skillId: "kouha", chance: 0.10 }
             ]
+        },
+
+        // Relayer: живёт в шкафчиках (объект Locker), в пулы призраков не входит.
+        // TODO: в ГДД HP = 1 (похоже на заглушку), поставлено 400. Мувсет и отсутствие уязвимостей - по ГДД.
+        "relayer": {
+            name: "Relayer",
+            hp: 400,
+            sp: 60,
+            canEscape: false,
+            levels: [1, 2],
+            affinities: {},
+            skills: ["heat_riser", "gigantomachia"],
+            drops: []
+        },
+
+        // ---- Враги ниже в ГДД описаны только названием. ВСЕ ЦИФРЫ ВРЕМЕННЫЕ (placeholder), ждём данные от геймдизайнера ----
+        "bone_machine": {
+            name: "Bone Machine", hp: 450, sp: 20, canEscape: true, levels: [1], placeholder: true,
+            affinities: { holy: "vuln", cut: "resist", gun: "resist" },
+            skills: ["bash", "cleave"],
+            drops: [{ skillId: "bash", chance: 0.10 }]
+        },
+        "reckoner": {
+            name: "Reckoner", hp: 500, sp: 24, canEscape: true, levels: [1], placeholder: true,
+            affinities: { occult: "vuln", gun: "resist" },
+            skills: ["gale_slash", "single_shot"],
+            drops: [{ skillId: "single_shot", chance: 0.10 }]
+        },
+        "young_god": {
+            name: "Young God", hp: 800, sp: 60, canEscape: true, levels: [2], placeholder: true,
+            affinities: { holy: "vuln", occult: "null" },
+            skills: ["eiga", "maeiga", "dia"],
+            drops: [{ skillId: "maeiga", chance: 0.08 }]
+        },
+        "suicide_machine": {
+            name: "Suicide Machine", hp: 600, sp: 40, canEscape: true, levels: [2], placeholder: true,
+            affinities: { blunt: "vuln", gun: "resist" },
+            skills: ["single_shot", "bullet_hell"],
+            drops: [{ skillId: "bullet_hell", chance: 0.08 }]
+        },
+        "pulse_demon": {
+            name: "Pulse Demon", hp: 650, sp: 60, canEscape: true, levels: [2], placeholder: true,
+            affinities: { cut: "vuln", occult: "resist" },
+            skills: ["eiga", "maeiga", "debilitate"],
+            drops: [{ skillId: "eiga", chance: 0.10 }]
+        },
+        "bodysnatcher": {
+            name: "Bodysnatcher", hp: 700, sp: 40, canEscape: true, levels: [2], placeholder: true,
+            affinities: { holy: "vuln", cut: "resist" },
+            skills: ["debilitate", "cleave", "gale_slash"],
+            drops: [{ skillId: "gale_slash", chance: 0.08 }]
         }
+    },
+
+    // Составы боёв. Ключ "ghost_<имя макета>" - пул призрака (instance variable Pool у Ghost, по умолчанию берётся по макету).
+    // Каждая строка = один возможный состав (до 4 врагов). Relayer сюда не входит - он только в шкафчиках.
+    ENCOUNTERS: {
+        "ghost_Level_1": [
+            ["helpless_child"],
+            ["weakling"],
+            ["helpless_child", "helpless_child"],
+            ["weakling", "helpless_child"],
+            ["bone_machine"],
+            ["reckoner"],
+            ["weakling", "bone_machine"],
+            ["weakling", "helpless_child", "helpless_child"]
+        ],
+        "ghost_Level_2": [
+            ["young_god"],
+            ["suicide_machine"],
+            ["bodysnatcher"],
+            ["pulse_demon", "bodysnatcher"],
+            ["suicide_machine", "pulse_demon"],
+            ["young_god", "bodysnatcher"]
+        ]
     }
 };
 

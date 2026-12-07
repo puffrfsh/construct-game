@@ -4,7 +4,15 @@
 	"sid": 587790986040204,
 	"isGlobal": false,
 	"editorNewInstanceIsReplica": true,
-	"instanceVariables": [],
+	"instanceVariables": [
+		{
+			"name": "EnemyType",
+			"type": "string",
+			"desc": "",
+			"show": true,
+			"sid": 936722748678440
+		}
+	],
 	"behaviorTypes": [],
 	"effectTypes": [],
 	"animations": {
