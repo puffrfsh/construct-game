@@ -458,7 +458,21 @@
 					"sid": 446476814170278,
 					"tags": "",
 					"instanceVariables": {},
-					"behaviors": {},
+					"behaviors": {
+						"TileMovement": {
+							"properties": {
+								"grid-width": 8,
+								"grid-height": 8,
+								"grid-offset-x": 0,
+								"grid-offset-y": 0,
+								"speed-x": 15,
+								"speed-y": 15,
+								"enabled": true,
+								"default-controls": false,
+								"isometric": false
+							}
+						}
+					},
 					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
@@ -467,8 +481,8 @@
 						"y": 106.86280822753906,
 						"width": 8,
 						"height": 8,
-						"originX": 0.5,
-						"originY": 0.5,
+						"originX": 0,
+						"originY": 0,
 						"color": [
 							1,
 							1,
@@ -501,6 +515,78 @@
 					"world": {
 						"x": 111.65281677246094,
 						"y": 63.84079360961914,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "NPC",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 4,
+					"sid": 280149606136760,
+					"tags": "",
+					"instanceVariables": {
+						"dialogId": "he"
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 16,
+						"y": 64,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "NPC",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 2",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 5,
+					"sid": 503983643854649,
+					"tags": "",
+					"instanceVariables": {
+						"dialogId": "she"
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 16,
+						"y": 80,
 						"width": 8,
 						"height": 8,
 						"originX": 0,
@@ -587,7 +673,7 @@
 	"effectTypes": [],
 	"width": 512,
 	"height": 512,
-	"unboundedScrolling": false,
+	"unboundedScrolling": true,
 	"sampling": "nearest",
 	"ambientLight": 0.03,
 	"vpX": 0.5,

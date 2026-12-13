@@ -185,18 +185,12 @@ globalThis.DB = {
     }
 };
 
-// Инициализация партии при первом запуске
+// Инициализация полной стартовой партии при первом запуске
 globalThis.initPartyIfNeeded = () => {
     if (!globalThis.gameParty || typeof globalThis.gameParty[0]?.sp !== "number") {
-        const t = globalThis.DB.PARTY_TEMPLATES.me;
-        globalThis.gameParty = [{ id: "me", ...t, skills: [...t.skills] }];
+        globalThis.gameParty = ["me", "he", "she"].map(id => {
+            const t = globalThis.DB.PARTY_TEMPLATES[id];
+            return { id, ...t, skills: [...t.skills] };
+        });
     }
-};
-
-// Добавление союзника в партию
-globalThis.addPartyMember = (id) => {
-    globalThis.initPartyIfNeeded();
-    if (globalThis.gameParty.some(m => m.id === id)) return;
-    const t = globalThis.DB.PARTY_TEMPLATES[id];
-    if (t) globalThis.gameParty.push({ id, ...t, skills: [...t.skills] });
 };

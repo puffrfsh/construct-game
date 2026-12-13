@@ -205,7 +205,7 @@
 					"sid": 932011328767897,
 					"tags": "",
 					"instanceVariables": {
-						"dialogId": "recruit_he"
+						"dialogId": "he"
 					},
 					"behaviors": {},
 					"materialSurfaceType": "smooth",
@@ -241,7 +241,7 @@
 					"sid": 751571545865479,
 					"tags": "",
 					"instanceVariables": {
-						"dialogId": "recruit_she"
+						"dialogId": "she"
 					},
 					"behaviors": {},
 					"materialSurfaceType": "smooth",
@@ -730,7 +730,7 @@
 	"effectTypes": [],
 	"width": 512,
 	"height": 512,
-	"unboundedScrolling": false,
+	"unboundedScrolling": true,
 	"sampling": "nearest",
 	"ambientLight": 0.03,
 	"vpX": 0.5,
