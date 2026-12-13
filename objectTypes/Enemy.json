@@ -11,6 +11,13 @@
 			"desc": "",
 			"show": true,
 			"sid": 936722748678440
+		},
+		{
+			"name": "CountOfEnemies",
+			"type": "number",
+			"desc": "количество врагов в спрайте",
+			"show": true,
+			"sid": 338390046940206
 		}
 	],
 	"behaviorTypes": [],

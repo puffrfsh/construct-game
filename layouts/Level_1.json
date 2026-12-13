@@ -124,12 +124,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 159.4702911376953,
-						"y": 67.6003189086914,
+						"x": 160,
+						"y": 64,
 						"width": 8,
 						"height": 8,
-						"originX": 0.5,
-						"originY": 0.5,
+						"originX": 0,
+						"originY": 0,
 						"color": [
 							1,
 							1,
@@ -238,15 +238,16 @@
 					"sid": 203123737846712,
 					"tags": "",
 					"instanceVariables": {
-						"EnemyType": "helpless_child"
+						"EnemyType": "helpless_child",
+						"CountOfEnemies": 1
 					},
 					"behaviors": {},
 					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 104,
-						"y": 64,
+						"x": 136,
+						"y": 40,
 						"width": 8,
 						"height": 8,
 						"originX": 0,
@@ -281,7 +282,7 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 40,
+						"x": 48,
 						"y": 56,
 						"width": 8,
 						"height": 8,
@@ -318,12 +319,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 44.106807708740234,
-						"y": 107.46024322509766,
+						"x": 40,
+						"y": 104,
 						"width": 8,
 						"height": 8,
-						"originX": 0.5,
-						"originY": 0.5,
+						"originX": 0,
+						"originY": 0,
 						"color": [
 							1,
 							1,
@@ -355,12 +356,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 155.48814392089844,
-						"y": 12.380343437194824,
+						"x": 152,
+						"y": 16,
 						"width": 8,
 						"height": 8,
-						"originX": 0.5,
-						"originY": 0.5,
+						"originX": 0,
+						"originY": 0,
 						"color": [
 							1,
 							1,
@@ -392,12 +393,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 112.32402038574219,
-						"y": 11.37305736541748,
+						"x": 112,
+						"y": 8,
 						"width": 8,
 						"height": 8,
-						"originX": 0.5,
-						"originY": 0.5,
+						"originX": 0,
+						"originY": 0,
 						"color": [
 							1,
 							1,
@@ -429,12 +430,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 91.99966621398926,
-						"y": 83.61607360839844,
+						"x": 96,
+						"y": 80,
 						"width": 8,
 						"height": 8,
-						"originX": 0.5,
-						"originY": 0.5,
+						"originX": 0,
+						"originY": 0,
 						"color": [
 							1,
 							1,
@@ -477,8 +478,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 76.62139320373535,
-						"y": 106.86280822753906,
+						"x": 80,
+						"y": 104,
 						"width": 8,
 						"height": 8,
 						"originX": 0,
@@ -506,15 +507,16 @@
 					"sid": 877728341030127,
 					"tags": "",
 					"instanceVariables": {
-						"EnemyType": "weakling"
+						"EnemyType": "weakling",
+						"CountOfEnemies": 2
 					},
 					"behaviors": {},
 					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 111.65281677246094,
-						"y": 63.84079360961914,
+						"x": 112,
+						"y": 64,
 						"width": 8,
 						"height": 8,
 						"originX": 0,
@@ -549,8 +551,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 16,
-						"y": 64,
+						"x": 8,
+						"y": 56,
 						"width": 8,
 						"height": 8,
 						"originX": 0,
@@ -585,8 +587,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 16,
-						"y": 80,
+						"x": 24,
+						"y": 56,
 						"width": 8,
 						"height": 8,
 						"originX": 0,
