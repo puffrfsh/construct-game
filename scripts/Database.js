@@ -5,7 +5,7 @@
 globalThis.DB = {
     // Баланс из ГДД
     BALANCE: {
-        K: 4,               // общий коэффициент баланса в формуле урона
+        K: 10,              // общий коэффициент баланса в формуле урона
         CRIT_CHANCE: 0.1,   // базовый шанс крита
         ESCAPE_CHANCE: 0.6  // базовый шанс побега
     },
@@ -56,12 +56,12 @@ globalThis.DB = {
         staccato:    { name: "Staccato",    type: "buff",   target: "single_ally",  costType: "sp",     cost: 12, buff: { def: 1.3 } },
         heat_riser:  { name: "Heat Riser",  type: "buff",   target: "single_ally",  costType: "sp",     cost: 24, buff: { atk: 1.6, def: 1.6 } },
 
-        // Дебаффы (type: "debuff", цель - противник; множители < 1, длительность 3 хода)
-        debilitate:  { name: "Debilitate",  type: "debuff", target: "single_enemy", costType: "sp",     cost: 8,  buff: { atk: 0.625, def: 0.625 }, accuracy: 0.9 },
+        // Дебаффы 
+        debilitate:  { name: "Debilitate",  type: "debuff", target: "single_enemy", costType: "sp", cost: 24, accuracy: 0.95, buff: { atk: 0.625, def: 0.625 } },
 
         // Навыки врагов (в списке умений ГДД их нет, значения временные)
         punch:         { name: "Punch",         type: "blunt", target: "single_enemy", power: 100, accuracy: 0.95 },        // бесплатная физ. атака
-        gigantomachia: { name: "Gigantomachia", type: "blunt", target: "all_enemies",  costType: "sp", cost: 12, power: 256, accuracy: 0.85 } // TODO: уточнить у геймдизайнера
+        gigantomachia: { name: "Gigantomachia", type: "blunt", target: "all_enemies",  costType: "sp", cost: 12, power: 256, accuracy: 0.85 }
     },
 
     // Предметы
@@ -78,8 +78,8 @@ globalThis.DB = {
             affinities: { blunt: "vuln", holy: "resist" },
             skills: ["cleave", "dia"],
             drops: [
-                { skillId: "cleave", chance: 0 },
-                { skillId: "dia",    chance: 1.0 } // !!! Временно повышен шанс выпадения с целью проверки !!!
+                { skillId: "cleave", chance: 0.12 },
+                { skillId: "dia",    chance: 0.08 }
             ]
         },
         "helpless_child": {
