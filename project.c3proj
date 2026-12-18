@@ -1,6 +1,6 @@
 {
 	"projectFormatVersion": 1,
-	"savedWithRelease": 51500,
+	"savedWithRelease": 51502,
 	"name": "Pihocchio",
 	"runtime": "c3",
 	"useWorker": "auto",
