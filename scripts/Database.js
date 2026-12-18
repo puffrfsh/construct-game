@@ -10,11 +10,11 @@ globalThis.DB = {
         ESCAPE_CHANCE: 0.6  // базовый шанс побега
     },
 
-    // Шаблоны партии (согласно ГДД: HP, специализации, лимит слотов умений)
+    // Шаблоны партии
     PARTY_TEMPLATES: {
-        me:  { name: "Я",   hp: 500, maxHp: 500, sp: 64,  maxSp: 64,  maxSkills: 8, skills: ["cleave"], spec: { phys: 1.0, mag: 1.0, heal: 1.0 } },
-        he:  { name: "ОН",  hp: 600, maxHp: 600, sp: 40,  maxSp: 40,  maxSkills: 4, skills: ["bash"],   spec: { phys: 1.4, mag: 0.7, heal: 0.8 } },
-        she: { name: "ОНА", hp: 450, maxHp: 450, sp: 116, maxSp: 116, maxSkills: 4, skills: ["kouha"],  spec: { phys: 0.7, mag: 1.3, heal: 1.4 } }
+        me:  { name: "Я",   hp: 500, maxHp: 500, sp: 220, maxSp: 220, maxSkills: 8, skills: ["bash", "eiga", "media"], weapon: null,     armor: null, accessory: null, spec: { phys: 1.0, mag: 1.0, heal: 1.0 } },
+        he:  { name: "ОН",  hp: 600, maxHp: 600, sp: 100, maxSp: 100, maxSkills: 4, skills: ["cleave", "sonic_punch", "single_shot"], weapon: "pistol", armor: null, accessory: null, spec: { phys: 1.4, mag: 0.7, heal: 0.8 } },
+        she: { name: "ОНА", hp: 450, maxHp: 450, sp: 310, maxSp: 310, maxSkills: 4, skills: ["dia", "kouha", "eiga"], weapon: null,     armor: null, accessory: null, spec: { phys: 0.7, mag: 1.3, heal: 1.4 } }
     },
 
     // Справочник умений (type: cut / gun / blunt / holy / occult / heal / buff)
@@ -67,6 +67,24 @@ globalThis.DB = {
     // Предметы
     ITEMS: {
         "Аптечка": { name: "Аптечка", heal: 40, battleUsable: true }
+    },
+
+    // Оружие (используется как бесплатная базовая атака в бою; предмет в инвентаре: "weapon:<id>")
+    WEAPONS: {
+        pipe:   { name: "Труба",    type: "blunt", power: 110, accuracy: 0.95 },
+        knife:  { name: "Нож",      type: "cut",   power: 115, accuracy: 0.95 },
+        pistol: { name: "Пистолет", type: "gun",   power: 125, accuracy: 0.92 },
+        rifle:  { name: "Винтовка", type: "gun",   power: 160, accuracy: 0.88 }
+    },
+
+    // Броня и аксессуары (предмет в инвентаре: "equip:<id>")
+    // def - бонус к защите в % (например, 20 -> множитель защиты 1.20 в знаменателе урона)
+    // affinities / atkMult - пассивные свойства
+    EQUIPMENT: {
+        scrap_vest:  { name: "Бронежилет", slot: "armor",     def: 15 },
+        heavy_plate: { name: "Пластины",   slot: "armor",     def: 30 },
+        lead_charm:  { name: "Оберег",     slot: "accessory", def: 10, affinities: { occult: "resist" } },
+        scope:       { name: "Прицел",     slot: "accessory", def: 0,  atkMult: 1.15 }
     },
 
     // Противники (ключ = instance variable EnemyType у объекта Enemy)
