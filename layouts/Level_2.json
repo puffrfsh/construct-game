@@ -129,7 +129,7 @@
 					"sid": 423752549011848,
 					"tags": "",
 					"instanceVariables": {
-						"ItemType": "Key1"
+						"ItemType": "второй ключ"
 					},
 					"behaviors": {},
 					"materialSurfaceType": "smooth",

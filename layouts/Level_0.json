@@ -563,7 +563,81 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 168,
+						"x": 104,
+						"y": 72,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Document",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 59,
+					"sid": 935267265917313,
+					"tags": "",
+					"instanceVariables": {
+						"docId": "hint_controls",
+						"fullscreen": true
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 64,
+						"y": 48,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Document",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 61,
+					"sid": 492381960058482,
+					"tags": "",
+					"instanceVariables": {
+						"docId": "hint_inventory",
+						"fullscreen": true
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 88,
 						"y": 72,
 						"width": 8,
 						"height": 8,
@@ -856,8 +930,8 @@
 					"showing": false,
 					"locked": false,
 					"world": {
-						"x": -20.702419568792678,
-						"y": 74.96949591582796,
+						"x": -16,
+						"y": -32,
 						"width": 200,
 						"height": 30,
 						"originX": 0,
