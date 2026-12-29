@@ -39,7 +39,7 @@
 							"height": 64,
 							"max-width": 64,
 							"max-height": 64,
-							"data": "5x0,31,46,61,76,91,73,88,103,118,55x0,32,3x44,92,74,89,104,119,55x0,33,3x44,93,74,89,104,119,55x0,34,3x44,94,74,89,104,119,55x0,35,3x44,95,74,89,104,119,2x0,31,46,91,106,49x0,36,40,44,10,96,75,90,105,120,2x0,32,47,92,107,50x0,33,44,92,74,89,104,119,3x0,33,48,93,108,44x0,58,73,88,103,118,0,33,44,92,74,89,104,119,0,31,46,41,79,94,109,44x0,59,74,89,104,119,0,33,44,92,74,89,104,119,0,35,50,65,80,95,110,0,37,52,97,112,39x0,59,74,89,104,119,0,33,44,92,74,89,104,119,0,36,51,66,81,96,111,0,38,53,98,113,39x0,59,74,89,104,119,0,33,44,92,74,89,104,119,51x0,59,74,89,104,119,0,33,44,92,74,89,104,119,31,46,61,76,3x46,58,73,88,103,118,39x0,59,74,89,104,119,0,33,44,92,74,89,104,119,32,6x44,59,74,89,104,119,39x0,59,74,89,104,119,0,33,44,11,4x76,41,6x44,59,74,89,104,119,2x0,1,16,35x0,59,74,89,104,119,0,33,13x44,59,74,89,104,119,2x0,4,19,35x0,59,74,89,104,119,0,34,44,10,4x51,40,6x44,59,74,89,104,119,2x0,5,20,35x0,59,74,89,104,119,0,34,44,59,74,89,104,119,32,6x44,59,74,89,104,119,2x0,6,21,35x0,59,74,89,104,119,0,34,44,59,74,89,104,119,36,4x51,40,44,59,74,89,104,119,39x0,59,74,89,104,119,0,34,44,59,74,89,104,119,5x0,29,44,59,74,89,104,119,39x0,59,74,89,104,119,0,34,44,59,74,89,104,119,5x0,29,44,59,74,89,104,119,0,28,7x43,58,73,88,103,118,25x0,59,74,89,104,119,0,34,44,59,74,89,104,119,5x0,29,44,59,74,89,104,119,0,29,7x44,59,74,89,104,119,25x0,60,75,90,105,120,0,34,44,59,74,89,104,119,5x0,29,44,59,74,89,104,119,0,29,2x44,37,52,67,97,13,59,74,89,104,119,31x0,34,44,59,74,89,104,119,5x0,29,44,59,74,89,104,119,0,29,2x44,38,53,68,98,14,59,74,89,104,119,25x0,28,5x43,41,44,11,9x43,41,44,11,5x43,41,3x44,8,14,2x44,59,74,89,104,119,25x0,29,33x44,59,74,89,104,119,25x0,30,7x81,40,11x44,10,5x45,40,3x44,7,13,2x44,59,74,89,104,119,33x0,29,11x44,59,74,89,104,119,0,29,2x44,37,52,67,97,13,59,74,89,104,119,25x0,43,58,73,88,103,118,2x0,29,11x44,59,74,89,104,119,0,29,2x44,38,53,68,98,14,59,74,89,104,119,25x0,13,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,0,29,7x44,59,74,89,104,119,25x0,20,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,0,30,7x45,60,75,90,105,120,25x0,20,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,39x0,20,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,3x0,1,16,34x0,20,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,3x0,8,23,34x0,20,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,39x0,20,59,74,89,104,119,2x0,29,2x44,10,5x45,40,2x44,59,74,89,104,119,0,1,16,36x0,20,59,74,89,104,119,2x0,29,2x44,59,74,89,104,119,0,29,2x44,59,74,89,104,119,0,4,19,36x0,20,59,74,89,104,119,2x0,29,2x44,59,74,89,104,119,0,29,2x44,59,74,89,104,119,0,5,20,36x0,20,59,74,89,104,119,2x0,29,2x44,59,74,89,104,119,0,29,2x44,59,74,89,104,119,0,6,21,36x0,20,59,74,89,104,119,2x0,29,2x44,59,74,89,104,119,0,29,2x44,59,74,89,104,119,39x0,20,59,74,89,104,119,2x0,29,2x44,59,74,89,104,119,0,29,2x44,59,74,89,104,119,39x0,20,59,74,89,104,119,2x0,29,2x44,11,5x43,41,2x44,59,74,89,104,119,39x0,14,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,39x0,45,60,75,90,105,120,2x0,29,11x44,59,74,89,104,119,47x0,30,4x45,40,44,10,4x45,60,75,90,105,120,52x0,29,44,59,74,89,104,119,57x0,29,44,59,74,89,104,119,50x0,37,52,67,97,112,2x0,29,44,59,74,89,104,119,50x0,38,53,68,98,113,2x0,29,44,59,74,89,104,119,57x0,29,44,59,74,89,104,119,57x0,29,44,59,74,89,104,119,57x0,29,44,59,74,89,104,119,57x0,29,44,59,74,89,104,119,57x0,29,44,59,74,89,104,119,57x0,29,44,59,74,89,104,119,49x0,31,46,91,106,4x0,29,44,59,74,89,104,119,49x0,33,48,92,107,4x0,30,45,60,75,90,105,120,49x0,34,49,93,108,60x0,35,50,94,109,60x0,36,51,96,111,375x0"
+							"data": "5x0,31,46,61,76,91,73,88,103,118,55x0,32,3x44,92,74,89,104,119,55x0,33,3x44,93,74,89,104,119,55x0,34,3x44,94,74,89,104,119,55x0,35,3x44,95,74,89,104,119,2x0,31,46,91,106,49x0,36,40,44,10,96,75,90,105,120,2x0,32,47,92,107,50x0,33,44,92,74,89,104,119,3x0,33,48,93,108,44x0,58,73,88,103,118,0,33,44,92,74,89,104,119,0,31,46,41,79,94,109,44x0,59,74,89,104,119,0,33,44,92,74,89,104,119,0,35,50,65,80,95,110,0,37,52,97,112,39x0,59,74,89,104,119,0,33,44,92,74,89,104,119,0,36,51,66,81,96,111,0,38,53,98,113,39x0,59,74,89,104,119,0,33,44,92,74,89,104,119,51x0,59,74,89,104,119,0,33,44,92,74,89,104,119,31,46,61,76,3x46,58,73,88,103,118,39x0,59,74,89,104,119,0,33,44,92,74,89,104,119,32,6x44,59,74,89,104,119,39x0,59,74,89,104,119,0,33,44,11,4x76,41,6x44,59,74,89,104,119,2x0,1,16,35x0,59,74,89,104,119,0,33,13x44,59,74,89,104,119,2x0,4,19,35x0,59,74,89,104,119,0,34,44,10,4x51,40,6x44,59,74,89,104,119,2x0,5,20,35x0,59,74,89,104,119,0,34,44,59,74,89,104,119,32,6x44,59,74,89,104,119,2x0,6,21,35x0,59,74,89,104,119,0,34,44,59,74,89,104,119,36,4x51,40,44,59,74,89,104,119,39x0,59,74,89,104,119,0,34,44,59,74,89,104,119,5x0,29,44,59,74,89,104,119,39x0,59,74,89,104,119,0,34,44,59,74,89,104,119,5x0,29,44,59,74,89,104,119,0,28,7x43,58,73,88,103,118,25x0,59,74,89,104,119,0,34,44,59,74,89,104,119,5x0,29,44,59,74,89,104,119,0,29,7x44,59,74,89,104,119,25x0,60,75,90,105,120,0,34,44,59,74,89,104,119,5x0,29,44,59,74,89,104,119,0,29,2x44,37,52,67,97,13,59,74,89,104,119,31x0,34,44,59,74,89,104,119,5x0,29,44,59,74,89,104,119,0,29,2x44,38,53,68,98,14,59,74,89,104,119,25x0,28,5x43,41,44,11,9x43,41,44,11,5x43,41,3x44,8,14,2x44,59,74,89,104,119,25x0,29,33x44,59,74,89,104,119,25x0,30,7x81,40,11x44,10,5x45,40,3x44,7,13,2x44,59,74,89,104,119,33x0,29,11x44,59,74,89,104,119,0,29,2x44,37,52,67,97,13,59,74,89,104,119,25x0,43,58,73,88,103,118,2x0,29,11x44,59,74,89,104,119,0,29,2x44,38,53,68,98,14,59,74,89,104,119,25x0,13,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,0,29,7x44,59,74,89,104,119,25x0,20,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,0,30,7x45,60,75,90,105,120,25x0,20,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,39x0,20,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,3x0,1,16,34x0,20,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,3x0,8,23,34x0,20,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,39x0,20,59,74,89,104,119,2x0,29,2x44,10,5x45,40,2x44,59,74,89,104,119,0,1,16,36x0,20,59,74,89,104,119,2x0,29,2x44,59,74,89,104,119,0,29,2x44,59,74,89,104,119,0,4,19,36x0,20,59,74,89,104,119,2x0,29,2x44,59,74,89,104,119,0,29,2x44,59,74,89,104,119,0,5,20,36x0,20,59,74,89,104,119,2x0,29,2x44,59,74,89,104,119,0,29,2x44,59,74,89,104,119,0,6,21,36x0,20,59,74,89,104,119,2x0,29,2x44,59,74,89,104,119,0,29,2x44,59,74,89,104,119,39x0,20,59,74,89,104,119,2x0,29,2x44,59,74,89,104,119,0,29,2x44,59,74,89,104,119,39x0,20,59,74,89,104,119,2x0,29,2x44,11,5x43,41,2x44,59,74,89,104,119,39x0,14,59,74,89,104,119,2x0,29,11x44,59,74,89,104,119,39x0,45,60,75,90,105,120,2x0,29,11x44,59,74,89,104,119,47x0,36,4x45,115,44,115v,4x45,60,75,90,105,120,52x0,98,44,38,74,89,104,119,57x0,33,44,59,74,89,104,119,50x0,37,52,97,112,3x0,33,44,59,74,89,104,119,50x0,38,53,98,113,3x0,29,44,59,74,89,104,119,57x0,29,44,59,74,89,104,119,57x0,29,44,59,74,89,104,119,57x0,29,44,59,74,89,104,119,57x0,29,44,59,74,89,104,119,57x0,29,44,59,74,89,104,119,57x0,29,44,59,74,89,104,119,49x0,31,46,91,106,4x0,29,44,59,74,89,104,119,49x0,33,48,92,107,4x0,30,45,60,75,90,105,120,49x0,34,49,93,108,60x0,35,50,94,109,60x0,36,51,96,111,375x0"
 						},
 						"tile-width": 8,
 						"tile-height": 8,
@@ -136,8 +136,752 @@
 					"showing": true,
 					"locked": false,
 					"world": {
+						"x": 192,
+						"y": 264,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Door",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 60,
+					"sid": 314148533937720,
+					"tags": "",
+					"instanceVariables": {
+						"requiredItem": "второй ключ"
+					},
+					"behaviors": {
+						"Solid": {
+							"properties": {
+								"enabled": true,
+								"use-instance-tags": true,
+								"tags": ""
+							}
+						}
+					},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 352,
+						"y": 112,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0,
+						"sampling": "nearest"
+					}
+				},
+				{
+					"type": "Elevator",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 62,
+					"sid": 167945847221731,
+					"tags": "",
+					"instanceVariables": {
+						"Active": false,
+						"TargetLayout": ""
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 432,
+						"y": 112,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Enemy",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Enemy0",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 63,
+					"sid": 880868443409050,
+					"tags": "",
+					"instanceVariables": {
+						"EnemyType": "young_god",
+						"CountOfEnemies": 2
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 192,
+						"y": 216,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Enemy",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Enemy0",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 64,
+					"sid": 750632190496397,
+					"tags": "",
+					"instanceVariables": {
+						"EnemyType": "bodysnatcher{\"is-c3-clipboard-data\":true,\"type\":\"world-instances\",\"items\":[{\"type\":\"Enemy\",\"properties\":{\"initially-visible\":true,\"initial-animation\":\"Enemy0\",\"initial-frame\":0,\"enable-collisions\":true,\"live-preview\":false},\"tags\":\"\",\"instanceVariables\":{\"EnemyType\":\"young_god\",\"CountOfEnemies\":2},\"behaviors\":{},\"materialSurfaceType\":\"smooth\",\"instanceFolderItem\":{\"sid\":880868443409050,\"expanded\":true},\"showing\":true,\"locked\":false,\"world\":{\"x\":192,\"y\":216,\"width\":8,\"height\":8,\"originX\":0,\"originY\":0,\"color\":[1,1,1,1],\"z\":0,\"angle\":0}}],\"object-types\":[{\"name\":\"Enemy\",\"plugin-id\":\"Sprite\",\"isGlobal\":false,\"editorNewInstanceIsReplica\":true,\"instanceVariables\":[{\"name\":\"EnemyType\",\"type\":\"string\",\"desc\":\"\",\"show\":true},{\"name\":\"CountOfEnemies\",\"type\":\"number\",\"desc\":\"количество врагов в спрайте\",\"show\":true}],\"behaviorTypes\":[],\"effectTypes\":[],\"animations\":{\"items\":[{\"frames\":[{\"width\":8,\"height\":8,\"originX\":0,\"originY\":0,\"originalSource\":\"\",\"exportFormat\":\"lossless\",\"exportQuality\":0.8,\"fileType\":\"image/png\",\"imageDataIndex\":0,\"useCollisionPoly\":true,\"duration\":1,\"tag\":\"\"}],\"name\":\"Enemy0\",\"isLooping\":false,\"isPingPong\":false,\"repeatCount\":1,\"repeatTo\":0,\"speed\":5}],\"subfolders\":[],\"name\":\"Animations\"}}],\"3d-models\":[],\"project-uid\":\"z5ne8ta6vmx\",\"imageData\":[\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAcUlEQVR4AYSPQQ6AIAwEl/oYg+HoP7zoL/UnHomcfIpiFwLpTcLQZllaKvhZEmPM9LwxZQs10itsd01b5CWpqmbHMkKCR4sqlS0TBpx+zQqjpbQWfeXmtLtiNwc1/qm3UAEWei886AYKCisRcLoQgvsAAAD//7gJp6kAAAAGSURBVAMAQVI1ilWuBmAAAAAASUVORK5CYII=\"]}",
+						"CountOfEnemies": 2
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
 						"x": 112,
-						"y": 120,
+						"y": 136,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Enemy",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Enemy0",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 65,
+					"sid": 956408059122652,
+					"tags": "",
+					"instanceVariables": {
+						"EnemyType": "young_god",
+						"CountOfEnemies": 2
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 328,
+						"y": 80,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Enemy",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Enemy0",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 66,
+					"sid": 207419539669083,
+					"tags": "",
+					"instanceVariables": {
+						"EnemyType": "bodysnatcher",
+						"CountOfEnemies": 1
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 112,
+						"y": 56,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Enemy",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Enemy0",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 67,
+					"sid": 104074479765776,
+					"tags": "",
+					"instanceVariables": {
+						"EnemyType": "bodysnatcher",
+						"CountOfEnemies": 2
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 240,
+						"y": 104,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Document",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 2",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 68,
+					"sid": 548897042658293,
+					"tags": "",
+					"instanceVariables": {
+						"docId": "phone_note_6",
+						"fullscreen": true
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 56,
+						"y": 56,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Document",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 2",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 69,
+					"sid": 169142523143136,
+					"tags": "",
+					"instanceVariables": {
+						"docId": "phone_note_7",
+						"fullscreen": true
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 224,
+						"y": 256,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Document",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 2",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 70,
+					"sid": 964769936296213,
+					"tags": "",
+					"instanceVariables": {
+						"docId": "phone_note_8",
+						"fullscreen": true
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 192,
+						"y": 24,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Document",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 2",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 71,
+					"sid": 342584776902128,
+					"tags": "",
+					"instanceVariables": {
+						"docId": "phone_note_9",
+						"fullscreen": true
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 408,
+						"y": 112,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Enemy",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Enemy0",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 72,
+					"sid": 466535851360207,
+					"tags": "",
+					"instanceVariables": {
+						"EnemyType": "young_god",
+						"CountOfEnemies": 3
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 296,
+						"y": 144,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Locker",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 73,
+					"sid": 275881593079243,
+					"tags": "",
+					"instanceVariables": {
+						"Id": "L1",
+						"Contains": "Аптечка"
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 96,
+						"y": 152,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Locker",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 74,
+					"sid": 166386296671260,
+					"tags": "",
+					"instanceVariables": {
+						"Id": "L1",
+						"Contains": "relayer"
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 192,
+						"y": 8,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Locker",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 75,
+					"sid": 398983509689827,
+					"tags": "",
+					"instanceVariables": {
+						"Id": "L1",
+						"Contains": "relayer"
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 160,
+						"y": 216,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Locker",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 76,
+					"sid": 787670770551184,
+					"tags": "",
+					"instanceVariables": {
+						"Id": "L1",
+						"Contains": "relayer"
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 264,
+						"y": 112,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Ghost",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 77,
+					"sid": 341620583753740,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {
+						"TileMovement": {
+							"properties": {
+								"grid-width": 8,
+								"grid-height": 8,
+								"grid-offset-x": 0,
+								"grid-offset-y": 0,
+								"speed-x": 15,
+								"speed-y": 15,
+								"enabled": true,
+								"default-controls": false,
+								"isometric": false
+							}
+						}
+					},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 192,
+						"y": 32,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Ghost",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 78,
+					"sid": 335916214313301,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {
+						"TileMovement": {
+							"properties": {
+								"grid-width": 8,
+								"grid-height": 8,
+								"grid-offset-x": 0,
+								"grid-offset-y": 0,
+								"speed-x": 15,
+								"speed-y": 15,
+								"enabled": true,
+								"default-controls": false,
+								"isometric": false
+							}
+						}
+					},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 208,
+						"y": 80,
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Ghost",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 79,
+					"sid": 805419535360083,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {
+						"TileMovement": {
+							"properties": {
+								"grid-width": 8,
+								"grid-height": 8,
+								"grid-offset-x": 0,
+								"grid-offset-y": 0,
+								"speed-x": 15,
+								"speed-y": 15,
+								"enabled": true,
+								"default-controls": false,
+								"isometric": false
+							}
+						}
+					},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 384,
+						"y": 112,
 						"width": 8,
 						"height": 8,
 						"originX": 0,

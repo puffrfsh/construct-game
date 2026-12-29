@@ -139,7 +139,7 @@ export async function start(runtime) {
     const LEVEL_STARTS = {
         "Level_0": { x: 16, y: 32 },
         "Level_1": { x: 16, y: 64 },
-        "Level_2": { x: 16, y: 64 },
+        "Level_2": { x: 16, y: 54 },
         "Level_3": { x: 16, y: 56 }    // временные координаты
     };
 
