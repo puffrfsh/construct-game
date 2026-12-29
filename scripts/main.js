@@ -249,7 +249,7 @@ export async function start(runtime) {
             if (type) for (const inst of type.getAllInstances()) inst.isVisible = false;
         }
 
-        // Предупреждаем в консоль, если интерактивные объекты или предметы лежат не на слое игрока
+        // Предупреждение в консоль, если интерактивные объекты или предметы лежат не на слое игрока
         const wrongLayer = new Set();
         for (const obj of [...interactables, ...items]) {
             if (obj.layer.name !== player.layer.name) wrongLayer.add(`${obj.objectType.name} (слой ${obj.layer.name})`);
@@ -443,7 +443,7 @@ export async function start(runtime) {
             "samopicec_1": { name: "...", text: "..." },
             "broken_satellite": { name: "...", text: "..." },
             "npc_1": {
-                name: "ЧЛЕН ПАРТИИ",
+                name: "НЕКТО",
                 text: "Привет. Ты в норме?",
                 choices: [
                     {
@@ -504,7 +504,6 @@ export async function start(runtime) {
             const cleanFont = String(getDialogFontFace()).replace(/^["']|["']$/g, "");
             _measureCtx.font = `${fontPt}pt "${cleanFont}"`;
 
-            // Запас 4 px гарантирует, что Construct 3 не сделает свой автоперенос раньше нашего \n
             const safeWidth = Math.max(10, maxWidthPx - 4);
             const measure = str => _measureCtx.measureText(str).width;
             const lines = [];
@@ -981,10 +980,10 @@ export async function start(runtime) {
             const eq = parseEquipItem(id);
             if (eq) return eq.slot; // "weapon" | "armor" | "accessory"
             if (ITEM_ICON_NAMES[id]) return ITEM_ICON_NAMES[id];
-            return id; // ключевые предметы (из obj.instVars.ItemType) — заведи анимацию с таким же именем
+            return id;
         }
 
-        // Обрезает текст под ширину ячейки сетки (грубая оценка по символам при fontPt=6)
+        // Обрезает текст под ширину ячейки сетки
         function truncateLabel(str, cellW) {
             const maxChars = Math.max(3, Math.floor(cellW / 9));
             if (str.length <= maxChars) return str;
@@ -1038,8 +1037,7 @@ export async function start(runtime) {
         }
 
         // === Разбор и приведение имен предметов ===
-
-        // Ищет расходник в DB.ITEMS по русскому названию или английскому имени иконки
+        // Поиск расходника в DB.ITEMS по русскому названию или английскому имени иконки
         function resolveSupplyKey(rawId) {
             const clean = String(rawId || "").trim();
             if (!clean) return null;
@@ -1048,7 +1046,6 @@ export async function start(runtime) {
             const lower = stripped.toLowerCase();
             const dbItems = globalThis.DB?.ITEMS || {};
 
-            // Прямое совпадение с ключом в DB.ITEMS
             if (dbItems[stripped]) return stripped;
 
             // Поиск без учета регистра по ключам и названиям в DB.ITEMS
@@ -1069,7 +1066,7 @@ export async function start(runtime) {
             return null;
         }
 
-        // Ищет умение в DB.SKILLS по ключу или названию без учета регистра
+        // Поиск умения в DB.SKILLS по ключу или названию без учета регистра
         function resolveSkillKey(rawSkill) {
             const clean = String(rawSkill || "").trim();
             if (!clean) return null;
@@ -1250,11 +1247,10 @@ export async function start(runtime) {
             const iconTabs = ["supplies", "cards", "keys"];
             const hasIcons = iconTabs.includes(invMode);
 
-            // Реальные внешние границы верхнего ряда карточек ("Леч." .. "Экип.")
             let tabsLeft = x + 2;
             let tabsRight = x + w - 2;
 
-            // Верхняя строка: все вкладки показаны сразу, каждая в своей рамке; активная — с акцентной рамкой
+            // Верхняя строка
             if (MAIN_TABS.includes(invMode)) {
                 const tabGap = 2;
                 const tabW = Math.floor((w - 4 - tabGap * (MAIN_TABS.length - 1)) / MAIN_TABS.length);
@@ -1271,7 +1267,6 @@ export async function start(runtime) {
                     makeInvText(layerName, tx + 1, ty + 3, tw - 2, th - 2,
                         MAIN_TAB_LABELS[t], active ? colors.select : colors.text, 4, "center");
                 });
-                // Отдельный разделитель нужен только там, где нет верхней грани сетки
                 if (!hasIcons) {
                     makeInvRect(layerName, tabsLeft, y + 16, tabsRight - tabsLeft, 1, colors.hint);
                 }
@@ -1279,8 +1274,8 @@ export async function start(runtime) {
                 makeInvText(layerName, x + 5, y + 4, w - 10, 10, title, colors.title);
             }
 
-            // Список пунктов: иконки-сеткой (с видимыми линиями ячеек) для Лечения/Карточек/Ключей,
-            // одна колонка текстом — для Записок и подменю выбора
+            // Список пунктов: иконки-сеткой для Лечения/Карточек/Ключей,
+            // одна колонка текстом для Записок и подменю выбора
             if (hasIcons) {
                 const { cols, rows, cellH, startY, iconSize } = INV_GRID;
                 invSelected = Math.max(0, Math.min(invSelected, Math.max(0, invEntries.length - 1)));
@@ -1290,23 +1285,20 @@ export async function start(runtime) {
                     Math.max(0, totalRows - rows)
                 );
 
-                // Боковые грани сетки жёстко привязаны к внешним граням карточек "Леч." и "Экип."
-                const gridLeft = tabsLeft;               // 6 — левая грань "Леч."
-                const gridRight = tabsRight;             // 154 — правая грань "Экип." (сам 1px-борт стоит на 153)
-                const gridTop = startY - 2;              // 24 (вровень с разделителем y + 16)
+                const gridLeft = tabsLeft;               // 6
+                const gridRight = tabsRight;             // 154
+                const gridTop = startY - 2;              // 24
                 const gridTotalW = gridRight - gridLeft; // 148
-                const gridSpan = gridTotalW - 1;         // 147 (расстояние от c=0 до c=cols)
-                const gridTotalH = rows * cellH + 1;     // 65 (строго от верха верхней до низа нижней грани)
+                const gridSpan = gridTotalW - 1;         // 147
+                const gridTotalH = rows * cellH + 1;     // 65
 
                 const colX = Array.from({ length: cols + 1 }, (_, c) =>
                     gridLeft + Math.round((c * gridSpan) / cols)
                 );
 
-                // Внешний контур сетки рисуем как рамку (чётная ширина 148 и 146 — без сдвига при Pixel rounding)
                 makeInvRect(layerName, gridLeft, gridTop, gridTotalW, gridTotalH, colors.hint);
                 makeInvRect(layerName, gridLeft + 1, gridTop + 1, gridTotalW - 2, gridTotalH - 2, colors.bg);
 
-                // Внутренние вертикальные и горизонтальные перегородки строго внутри контура
                 for (let c = 1; c < cols; c++) {
                     makeInvRect(layerName, colX[c], gridTop + 1, 1, gridTotalH - 2, colors.hint);
                 }
@@ -1387,8 +1379,7 @@ export async function start(runtime) {
                 }
             }
 
-            // Нижние два окна: слева — предмет и подсказка действия, справа — цели применения
-            // (или очередь объединения для Ключей). Для Записок нижние окна не рисуются вовсе.
+            // Нижние два окна
             if (hasIcons) {
                 const sel = invEntries[invSelected] || null;
                 const selTitle = sel ? fitHudLabel(sel.label, INV_HUD.leftW - 8, INV_HUD.fontPt + 1) : "";
@@ -1450,7 +1441,6 @@ export async function start(runtime) {
         // Открывает окно инвентаря на вкладке Леч.
         function openInventory() {
             if (isInventoryOpen || isDialogOpen || isDocumentOpen) return;
-            // Приводим уже лежащие в сумке предметы к единому формату
             for (let i = 0; i < inventory.length; i++) {
                 inventory[i] = normalizeItemId(inventory[i]);
             }
@@ -1512,7 +1502,6 @@ export async function start(runtime) {
         function useSelectedInventoryItem() {
             if (invEntries.length === 0) return;
 
-            // Открытие найденной записки полноэкранным текстом
             if (invMode === "notes") {
                 const entry = invEntries[invSelected];
                 const docData = DOCUMENT_DATABASE[entry.docId];
@@ -1526,7 +1515,7 @@ export async function start(runtime) {
                 return;
             }
 
-            // Вкладка ключей: переход в нижнее меню и выполнение Использовать или Объединить
+            // Переход в нижнее меню и выполнение Использовать или Объединить во вкладке Ключей
             if (invMode === "keys") {
                 const entry = invEntries[invSelected];
                 if (parseEquipItem(entry.id)) {
@@ -1537,7 +1526,6 @@ export async function start(runtime) {
                     return;
                 }
 
-                // Первое нажатие переводит управление в нижнее меню
                 if (!keyActionMenu) {
                     keyActionMenu = true;
                     keyActionIndex = 0;
@@ -1545,7 +1533,7 @@ export async function start(runtime) {
                     return;
                 }
 
-                // Выбран пункт Использовать
+                // Пункт Использовать
                 if (keyActionIndex === 0) {
                     keyActionMenu = false;
                     keyActionIndex = 0;
@@ -1569,7 +1557,7 @@ export async function start(runtime) {
                     return;
                 }
 
-                // Выбран пункт Объединить: добавляем или убираем ключ из очереди
+                // Пункт Объединить
                 const qIdx = combineQueue.indexOf(entry.id);
                 if (qIdx !== -1) combineQueue.splice(qIdx, 1);
                 else combineQueue.push(entry.id);
@@ -1627,7 +1615,7 @@ export async function start(runtime) {
                 return;
             }
 
-            // Замена одного из текущих умений, когда все слоты заняты
+            // Замена одного из текущих умений, если все слоты заняты
             if (invMode === "replace") {
                 const slotIdx = invEntries[invSelected].slotIndex;
                 const oldId = pendingMember.skills[slotIdx];
@@ -1908,7 +1896,7 @@ export async function start(runtime) {
                 return;
             }
 
-            // Объект с замком (дверь, для которой нужен ключ из инвентаря)
+            // Объект с замком
             if (obj.instVars && obj.instVars.requiredItem !== undefined) {
                 const required = obj.instVars.requiredItem;
                 speaker = "ДЕЙСТВИЕ";
@@ -1947,7 +1935,7 @@ export async function start(runtime) {
                 return;
             }
 
-            // Осматриваемые объекты с затемнением (бывшие Samopicec и broken_satellite теперь Inspectable)
+            // Осматриваемые объекты с затемнением
             const NOTE_TYPES = ["Inspectable"];
             const rawData = DIALOG_DATABASE[obj.instVars?.dialogId || "default"];
             const data = typeof rawData === "function" ? rawData() : rawData;
@@ -1962,14 +1950,14 @@ export async function start(runtime) {
                 return;
             }
 
-            // Остальное: обычные диалоги (NPC и т.п.) без затемнения
+            // обычные диалоги без затемнения
             if (!data) { speaker = "ОШИБКА"; openDialog("Запись повреждена."); return; }
             if (typeof data === "string") { speaker = "НЕИЗВЕСТНО"; openDialog(data); return; }
             speaker = data.name || "";
             openDialog(data.text, data.choices);
         }
 
-        // Показывает и позиционирует подсказку "E" над ближайшим объектом взаимодействия
+        // подсказка "E" над ближайшим объектом взаимодействия
         function updateHint() {
             if (!hint) return;
 
@@ -1994,7 +1982,7 @@ export async function start(runtime) {
             hint.x += hx - (hb.left + hb.right) / 2;
             hint.y += (hyTop - 1) - hb.bottom;
 
-            // Если подсказка уходит за верхний край экрана, переносим ее под объект
+            // Если вдрууг подсказка уходит за верхний край экрана, переносит ее под объект
             hb = hint.getBoundingBox();
             if (hb.top < hint.layer.getViewport().top) {
                 const [, hyBottom] = toHintLayer(bb.bottom);

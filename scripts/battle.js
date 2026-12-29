@@ -25,7 +25,7 @@ export async function start(runtime) {
     // Общее состояние уровней, сохраняется при переходах между макетами
     globalThis.levelState = globalThis.levelState || {};
 
-    // Сбрасываем старые обработчики прошлого макета и зажатые клавиши
+    // Сброс старых обработчиков с прошлого макета и зажатые клавиши
     globalThis.currentLayoutTick = null;
     globalThis.currentLayoutKeyDown = null;
     globalThis.currentLayoutPointerDown = null;
@@ -66,7 +66,7 @@ export async function start(runtime) {
     const UNIT_SIZE = 16;
     const MSG_BOX = { x: 20, y: 4, w: 120, h: 20 };
 
-    // Позиции союзников слева: ГГ впереди по центру, ОН сзади сверху, ОНА сзади снизу
+    // Позиции союзников слева: гг впереди по центру, ОН сзади сверху, ОНА сзади снизу
     const PARTY_SLOTS = [
         { x: 34, y: 44 },
         { x: 12, y: 28 },
@@ -83,7 +83,7 @@ export async function start(runtime) {
 
     // Настройки сдвига вперед при атаке и дрожания при получении урона
     const MOVE_OFFSET = 6;      // на сколько пикселей юнит выходит вперед
-    const MOVE_SPEED = 48;      // скорость движения в пикселях в секунду (0 делает сдвиг мгновенным)
+    const MOVE_SPEED = 48;      // скорость движения в пикселях в секунду
     const SHAKE_DURATION = 0.5; // длительность дрожания в секундах
     const SHAKE_AMP = 2;        // сила дрожания влево и вправо в пикселях
     const SHAKE_FREQ = 45;      // скорость дрожания
@@ -100,7 +100,7 @@ export async function start(runtime) {
     // Пункты главного меню боя
     const MENU = ["Атака", "Предмет", "Анализ", "Защита", "Побег"];
 
-    // Цвета интерфейса в формате RGB от 0 до 1
+    // Цвета интерфейса в формате RGB
     const COLORS = {
         white: [1, 1, 1], gray: [0.5, 0.5, 0.5], dim: [0.2, 0.2, 0.2], red: [0.95, 0.25, 0.25],
         blue: [0.35, 0.6, 1], yellow: [1, 0.85, 0.2], panel: [0.04, 0.05, 0.04]
@@ -109,7 +109,7 @@ export async function start(runtime) {
     // Если true, пишет служебные сообщения в консоль браузера
     const DEBUG_BATTLE = true;
 
-    // Объекты, которые надо спрятать при старте боя (чтобы не мешали глобальные объекты с других макетов)
+    // Объекты, которые надо спрятать при старте боя
     const KNOWN_OBJECTS = [
         "abyss", "AbyssText", "BattlePanel", "BattleText", "Blocker", "CollisionMap", "DeathCursor", "DeathPanel",
         "DeathTitleText", "DialogPanel", "DialogText", "Door", "Enemy", "ExitButton", "ExitText", "HintText",
