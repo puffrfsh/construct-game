@@ -85,10 +85,10 @@ export async function start(runtime) {
     const INV_GRID = {
         cols: 4, rows: 2,              // 4 колонки, 2 видимых ряда — как на макете ГД
         iconSize: 16,                  // размер самой иконки в px
-        cellW: (INV_UI.w - 4) / 4,          // сетка растянута на всю ширину окна
+        cellW: (INV_UI.w - 4) / 4,     // базовая ширина ячейки (точные границы считаются в redrawInventory)
         cellH: 32,
-        startX: INV_UI.x + 2,          // левый край сетки — у самой рамки окна
-        startY: INV_UI.y + 19          // сразу под линией под вкладками
+        startX: INV_UI.x + 2,          // левый край сетки — с отступом 1 px от рамки
+        startY: INV_UI.y + 18          // startY - 2 === INV_UI.y + 16 (вровень с линией под вкладками)
     };
 
     const DEFAULT_FONT_FACE = "deltarune-8-bit-font-cyrillic"; // запасное имя шрифта
@@ -117,7 +117,7 @@ export async function start(runtime) {
         textPad: 4,
         maxLines: 8,                   // сколько строк помещается на одной странице
         backdropOpacity: 0.6,          // прозрачность темного задника под окном
-        fadeDuration: 1,               // длительность затемнения в секундах
+        fadeDuration: 0.3,               // длительность затемнения в секундах
         colors: {
             border:   [1, 1, 1],
             bg:       [0.04, 0.05, 0.04],
@@ -688,6 +688,46 @@ export async function start(runtime) {
             "hint_party_she": {
                 title: "ЗАПИСЬ",
                 text: "Она сильна в магии и лечении, слаба в ближнем бою.\nОружие - револьвер."
+            },
+            "phone_note_1": {
+                title: "ЗАПИСЬ 1",
+                text: "Прошлой ночью я уснул в своей кровати. Сегодня я просыпаюсь на земляном полу. Я могу ошибаться, но комната кажется очень просторной и практически пустой. В углу сидел человек, поедающий пневматическую дрель.\n\nЗвук миллиона одновременно скрежещущих зубов оказался очень эротичным ощущением. Бурление масла щекотало барабанные перепонки.\n\nЯ не был привязан или закован в кандалы. Я просто сидел там, на земле, погружённый в транс. Я ощутил странное желание доказать что-то <неразборчиво>. Невероятно."
+            },
+            "phone_note_2": {
+                title: "ЗАПИСЬ 2",
+                text: "Его глаза сравнялись с моими. Хотелось отпрянуть, но я сидел, нервно улыбался и ждал. Я знал, что он может выплюнуть в меня лезвие.\n\nОн и в самом деле начал в меня плеваться. Но то, что он выплюнул, не было похоже на лезвие. Это было что-то вроде жижи, но не совсем.\n\nОн издал странный звук и начал облизывать моё лицо. Собрал комнату в кучу. Дух захватывает. Продолжение следует."
+            },
+            "phone_note_3": {
+                title: "ЗАПИСЬ 3",
+                text: "Хрусть-хрусть. Его шея произнесла эти слова в таком порядке. Он был полон ложных мечтаний и аморальной ауры. И парши. Я мог это унюхать. Он сорвал с себя пожелтевшую майку. Под ней была белая майка. Он надел шляпу неизвестного происхождения. Хрюкая, он выплюнул что-то, напоминающее остатки легкого. Это был <неразборчиво>? Отвратительное шипение восхитительно действовало на мои чувства.\n\n- Это прорыв, - сказал я. Ошибка.\n\nОн повернулся, указал на меня костлявым пальцем и сказал:\n\n- Молчи, пока к тебе не обратятся!\n\nМое возбуждение было мгновенно подавлено."
+            },
+            "phone_note_4": {
+                title: "ЗАПИСЬ 4",
+                text: "Я увидел, как поднимается чёрная занавесь. Не совсем. Хрусть-хрусть. Таково было моё настроение. Ничто превратилось в большее ничто. Неужели меня проглатывает что-то неописуемое? Типа.\n\nОн потел так сильно, что превращался в <неразборчиво>. Углы комнаты уже приближались к центру, настолько сильно эти рабы мешали своё тесто ненависти. Как часы. Ничто не могло бы разорвать эту удушающую хватку. Я проглотил свои мысли и убедился, что смотрю на Него. Он превратил месиво в кашу. А затем... Случилось это."
+            },
+            "phone_note_5": {
+                title: "ЗАПИСЬ 5",
+                text: "Он повернул голову так быстро что разнёс всю комнату на части. Ржавчина превращалась в грязь.\n\n- Ты так кого-нибудь убьешь, - сказал Он, хлеща языком.\n\nЖестокость и насилие. Ну и напев. Пошлый и наглый. Я поднялся с пола и кивнул. Каждая капля крови текла именно так, как нужно. Он чувствовал такие вещи"
+            },
+            "phone_note_6": {
+                title: "ЗАПИСЬ 6",
+                text: "Когда я заглянул в бездну, я увидел отсутствие ничего. Волну ничего, если хотите.\n\nОн сорвал с себя пожелтевшую майку. Под ней был унылый коричневый костюм. Он надел грязные кожаные ботинки на мою шею и толкнул меня в дыру.\n\nОн и остальные участники сборища последовали за мной.\n\nНе знаю есть ли у них имена."
+            },
+            "phone_note_7": {
+                title: "ЗАПИСЬ 7",
+                text: "маленький барабанщик играл парам пам пам а большой барабанщик стонал в этом я был уверен\n\nон топнул ногой и шепнул тишиной превратившейся в оглушающий шум он вдавил что то в землю\n\nубийство казалось вечным в конце маленький проход или большой проем"
+            },
+            "phone_note_8": {
+                title: "ЗАПИСЬ 8",
+                text: "чух чух чух с таким звуком он уходил\n\nдумаю это и есть другое измерение\n\nя уже начал было шевелить губами собираясь заговорить как он вдруг закрыл мне рот ладонью его пальцы сжимали мой рот я снова повернулся увидел тающие воспоминания и яркие отрывки смутных идей\n\nконец или начало был близок я закрыл глаза в ожидании"
+            },
+            "phone_note_9": {
+                title: "ЗАПИСЬ 9",
+                text: "мы кружились вокруг отверстия разума охваченные неуверенностью регрессируя в бессмыслицу выход из всего что было и будет и было бы был окончен теперь что есть я до мозга костей напуган он режет себя садовым инструментом просто потому что мы подходим к вагону и он запрыгивает и зовет меня внутрь путешествие продолжается и черные птицы кружат в театре наших мозгов"
+            },
+            "phone_note_10": {
+                title: "ЗАПИСЬ 10",
+                text: "В прошлом я был абсолютным ничтожеством. Я был никем, бесцельно блуждающим по шатким границам своей хрупкой ментальной клетки. Мне необходимо было спасение. Он и стал моим спасителем.\n\nМне не нужны любовь или желание. Мне нужно рациональное понимание. Мне нужна живописная реальность. Мне нужна цельная картина настоящей жизни.\n\nМне нужна грязь."
             }
         };
 
@@ -807,6 +847,7 @@ export async function start(runtime) {
         const MAIN_TAB_LABELS = { supplies: "Леч.", cards: "Карт.", keys: "Ключи", notes: "Зап.", equip: "Экип." };
         let invMode = "supplies";
         let invSelected = 0;
+        let notesScroll = 0;
         let invEntries = [];
         let pendingCardId = null;      // полная строка предмета вида "card:dia"
         let pendingSkillId = null;     // ID умения вида "dia"
@@ -814,6 +855,8 @@ export async function start(runtime) {
         let pendingHealItemId = null;  // ID лечащего предмета для выбора цели
         let pendingEquipId = null;     // строка предмета вида "weapon:..." или "equip:..."
         let combineQueue = [];         // очередь объединяемых ключевых предметов (сбрасывается при закрытии/Esc)
+        let keyActionMenu = false;     // открыт ли выбор действия в нижнем меню для ключа
+        let keyActionIndex = 0;        // выбранный пункт в нижнем меню (0 Использовать, 1 Объединить)
         const invDynamic = [];
 
         // Создает прямоугольник окна инвентаря из InvPanel
@@ -925,20 +968,164 @@ export async function start(runtime) {
 
         // Обрезает текст под ширину ячейки сетки (грубая оценка по символам при fontPt=6)
         function truncateLabel(str, cellW) {
-            const maxChars = Math.max(3, Math.floor(cellW / 9)); // ~6.2px на символ при fontPt 6
+            const maxChars = Math.max(3, Math.floor(cellW / 9));
             if (str.length <= maxChars) return str;
             return str.slice(0, maxChars - 1) + "…";
         }
 
+        // === Форматирование названия предмета в нижнем окне ===
+        let cachedInvFont = null;
+
+        // Читает актуальный шрифт из объекта InvText
+        function getInvFontFace() {
+            if (cachedInvFont) return cachedInvFont;
+            const textType = runtime.objects.InvText;
+            if (textType) {
+                const existing = textType.getFirstInstance();
+                if (existing?.fontFace) {
+                    cachedInvFont = existing.fontFace;
+                    return cachedInvFont;
+                }
+                const tmp = textType.createInstance(player.layer.name, -9999, -9999);
+                const face = tmp.fontFace;
+                tmp.destroy();
+                if (face) {
+                    cachedInvFont = face;
+                    return cachedInvFont;
+                }
+            }
+            return getDialogFontFace();
+        }
+
+        // Обрезает длинное название в нижнем окне до первого слова с тремя точками
+        function fitHudLabel(str, maxWidthPx, fontPt) {
+            const text = String(str || "").trim();
+            if (!text) return "";
+
+            const cleanFont = String(getInvFontFace()).replace(/^["']|["']$/g, "");
+            _measureCtx.font = `${fontPt}pt "${cleanFont}"`;
+            const safeWidth = Math.max(10, maxWidthPx - 3);
+            const measure = s => _measureCtx.measureText(s).width;
+
+            if (measure(text) <= safeWidth) return text;
+
+            const firstWord = text.split(/\s+/)[0];
+            if (measure(`${firstWord}...`) <= safeWidth) return `${firstWord}...`;
+
+            let cut = firstWord;
+            while (cut.length > 1 && measure(`${cut}...`) > safeWidth) {
+                cut = cut.slice(0, -1);
+            }
+            return `${cut}...`;
+        }
+
+        // === Разбор и приведение имен предметов ===
+
+        // Ищет расходник в DB.ITEMS по русскому названию или английскому имени иконки
+        function resolveSupplyKey(rawId) {
+            const clean = String(rawId || "").trim();
+            if (!clean) return null;
+
+            const stripped = clean.replace(/^(supply|item|heal):/i, "").trim();
+            const lower = stripped.toLowerCase();
+            const dbItems = globalThis.DB?.ITEMS || {};
+
+            // Прямое совпадение с ключом в DB.ITEMS
+            if (dbItems[stripped]) return stripped;
+
+            // Поиск без учета регистра по ключам и названиям в DB.ITEMS
+            for (const [key, data] of Object.entries(dbItems)) {
+                if (key.toLowerCase() === lower) return key;
+                if (data?.name && data.name.toLowerCase() === lower) return key;
+            }
+
+            // Поиск по английским именам иконок (medkit, ampule, white_oil, aglaophotis, spray)
+            for (const [ruKey, iconName] of Object.entries(ITEM_ICON_NAMES)) {
+                if (iconName.toLowerCase() === lower || ruKey.toLowerCase() === lower) {
+                    if (dbItems[ruKey]) return ruKey;
+                    if (dbItems[iconName]) return iconName;
+                    return ruKey;
+                }
+            }
+
+            return null;
+        }
+
+        // Ищет умение в DB.SKILLS по ключу или названию без учета регистра
+        function resolveSkillKey(rawSkill) {
+            const clean = String(rawSkill || "").trim();
+            if (!clean) return null;
+
+            const lower = clean.toLowerCase();
+            const skills = globalThis.DB?.SKILLS || {};
+            if (skills[clean]) return clean;
+
+            for (const [key, data] of Object.entries(skills)) {
+                if (key.toLowerCase() === lower) return key;
+                if (data?.name && data.name.toLowerCase() === lower) return key;
+            }
+
+            return null;
+        }
+
+        // Приводит строку ItemType к единому формату для вкладок инвентаря и боя
+        function normalizeItemId(rawId) {
+            const clean = String(rawId ?? "").trim();
+            if (!clean) return "";
+
+            // Карточка умения с префиксом card: в любом регистре
+            if (/^card:/i.test(clean)) {
+                const rawSkill = clean.slice(5).trim();
+                const skillKey = resolveSkillKey(rawSkill);
+                return `card:${skillKey || rawSkill.toLowerCase()}`;
+            }
+
+            // Снаряжение с префиксом weapon: или equip: в любом регистре
+            if (/^weapon:/i.test(clean)) {
+                const rawKey = clean.slice(7).trim();
+                const weapons = globalThis.DB?.WEAPONS || {};
+                const match = Object.keys(weapons).find(k => k.toLowerCase() === rawKey.toLowerCase());
+                return `weapon:${match || rawKey}`;
+            }
+            if (/^equip:/i.test(clean)) {
+                const rawKey = clean.slice(6).trim();
+                const equips = globalThis.DB?.EQUIPMENT || {};
+                const match = Object.keys(equips).find(k => k.toLowerCase() === rawKey.toLowerCase());
+                return `equip:${match || rawKey}`;
+            }
+
+            // Расходники для вкладки Леч.
+            const supplyKey = resolveSupplyKey(clean);
+            if (supplyKey) return supplyKey;
+
+            // Умение без префикса card: (например, dia или Cleave)
+            const bareSkill = resolveSkillKey(clean);
+            if (bareSkill) return `card:${bareSkill}`;
+
+            // Оружие или броня без префикса
+            const lower = clean.toLowerCase();
+            for (const [key, data] of Object.entries(globalThis.DB?.WEAPONS || {})) {
+                if (key.toLowerCase() === lower || data?.name?.toLowerCase() === lower) {
+                    return `weapon:${key}`;
+                }
+            }
+            for (const [key, data] of Object.entries(globalThis.DB?.EQUIPMENT || {})) {
+                if (key.toLowerCase() === lower || data?.name?.toLowerCase() === lower) {
+                    return `equip:${key}`;
+                }
+            }
+
+            return clean;
+        }
+
         // Определяет, к какой вкладке инвентаря относится предмет
         function matchesCategory(id, category) {
-            const isCard = id.startsWith("card:");
-            const isEquip = parseEquipItem(id) !== null;
-            const isSupply = Boolean(globalThis.DB?.ITEMS?.[id]);
+            const norm = normalizeItemId(id);
+            const isCard = norm.startsWith("card:");
+            const isSupply = Boolean(globalThis.DB?.ITEMS?.[norm]) || Boolean(ITEM_ICON_NAMES[norm]);
             if (category === "cards") return isCard;
             if (category === "supplies") return isSupply;
-            // Непривязанное оружие/броня/аксессуары пока не имеют своей вкладки
-            // (вкладка "equip" показывает партию, а не сумку) — временно живут в "Ключах".
+            // Снаряжение и квестовые предметы попадают во вкладку Ключи
             if (category === "keys") return !isCard && !isSupply;
             return true;
         }
@@ -1042,32 +1229,42 @@ export async function start(runtime) {
                 ];
             }
 
+            const iconTabs = ["supplies", "cards", "keys"];
+            const hasIcons = iconTabs.includes(invMode);
+
+            // Реальные внешние границы верхнего ряда карточек ("Леч." .. "Экип.")
+            let tabsLeft = x + 2;
+            let tabsRight = x + w - 2;
+
             // Верхняя строка: все вкладки показаны сразу, каждая в своей рамке; активная — с акцентной рамкой
             if (MAIN_TABS.includes(invMode)) {
-                const tabW = (w - 4) / MAIN_TABS.length;
+                const tabGap = 2;
+                const tabW = Math.floor((w - 4 - tabGap * (MAIN_TABS.length - 1)) / MAIN_TABS.length);
                 MAIN_TABS.forEach((t, ti) => {
-                    const tx = x + 2 + ti * tabW;
+                    const tx = x + 2 + ti * (tabW + tabGap);
                     const ty = y + 3;
-                    const tw = tabW - 2;
+                    const tw = tabW;
                     const th = 11;
+                    if (ti === 0) tabsLeft = tx;
+                    if (ti === MAIN_TABS.length - 1) tabsRight = tx + tw;
                     const active = invMode === t;
                     makeInvRect(layerName, tx, ty, tw, th, active ? colors.select : colors.hint);
                     makeInvRect(layerName, tx + 1, ty + 1, tw - 2, th - 2, colors.bg);
-                    makeInvText(layerName, tx + 1, ty + 3, tw, th - 2,
+                    makeInvText(layerName, tx + 1, ty + 3, tw - 2, th - 2,
                         MAIN_TAB_LABELS[t], active ? colors.select : colors.text, 4, "center");
                 });
-                makeInvRect(layerName, x + 3, y + 16, w - 6, 1, colors.hint);
+                // Отдельный разделитель нужен только там, где нет верхней грани сетки
+                if (!hasIcons) {
+                    makeInvRect(layerName, tabsLeft, y + 16, tabsRight - tabsLeft, 1, colors.hint);
+                }
             } else {
                 makeInvText(layerName, x + 5, y + 4, w - 10, 10, title, colors.title);
             }
 
             // Список пунктов: иконки-сеткой (с видимыми линиями ячеек) для Лечения/Карточек/Ключей,
             // одна колонка текстом — для Записок и подменю выбора
-            const iconTabs = ["supplies", "cards", "keys"];
-            const hasIcons = iconTabs.includes(invMode);
-
             if (hasIcons) {
-                const { cols, rows, cellW, cellH, startX, startY, iconSize } = INV_GRID;
+                const { cols, rows, cellH, startY, iconSize } = INV_GRID;
                 invSelected = Math.max(0, Math.min(invSelected, Math.max(0, invEntries.length - 1)));
                 const totalRows = Math.ceil(invEntries.length / cols) || 1;
                 const startRow = Math.min(
@@ -1075,38 +1272,88 @@ export async function start(runtime) {
                     Math.max(0, totalRows - rows)
                 );
 
-                // Линии сетки — рисуются всегда, даже если ячейка пустая (как на макете ГД)
-                for (let c = 0; c <= cols; c++) {
-                    makeInvRect(layerName, startX + c * cellW, startY - 2, 1, rows * cellH + 2, colors.hint);
+                // Боковые грани сетки жёстко привязаны к внешним граням карточек "Леч." и "Экип."
+                const gridLeft = tabsLeft;               // 6 — левая грань "Леч."
+                const gridRight = tabsRight;             // 154 — правая грань "Экип." (сам 1px-борт стоит на 153)
+                const gridTop = startY - 2;              // 24 (вровень с разделителем y + 16)
+                const gridTotalW = gridRight - gridLeft; // 148
+                const gridSpan = gridTotalW - 1;         // 147 (расстояние от c=0 до c=cols)
+                const gridTotalH = rows * cellH + 1;     // 65 (строго от верха верхней до низа нижней грани)
+
+                const colX = Array.from({ length: cols + 1 }, (_, c) =>
+                    gridLeft + Math.round((c * gridSpan) / cols)
+                );
+
+                // Внешний контур сетки рисуем как рамку (чётная ширина 148 и 146 — без сдвига при Pixel rounding)
+                makeInvRect(layerName, gridLeft, gridTop, gridTotalW, gridTotalH, colors.hint);
+                makeInvRect(layerName, gridLeft + 1, gridTop + 1, gridTotalW - 2, gridTotalH - 2, colors.bg);
+
+                // Внутренние вертикальные и горизонтальные перегородки строго внутри контура
+                for (let c = 1; c < cols; c++) {
+                    makeInvRect(layerName, colX[c], gridTop + 1, 1, gridTotalH - 2, colors.hint);
                 }
-                for (let r = 0; r <= rows; r++) {
-                    makeInvRect(layerName, startX, startY - 2 + r * cellH, cols * cellW, 1, colors.hint);
+                const innerW = Math.max(0, gridTotalW - 2);
+                for (let r = 1; r < rows; r++) {
+                    makeInvRect(layerName, gridLeft + 1, gridTop + r * cellH, innerW, 1, colors.hint);
                 }
 
                 for (let k = 0; k < invEntries.length; k++) {
                     const row = Math.floor(k / cols) - startRow;
                     if (row < 0 || row >= rows) continue;
                     const col = k % cols;
-                    const ix = startX + col * cellW + (cellW - iconSize) / 2;
-                    const iy = startY + row * cellH + (cellH - iconSize) / 2 - 2;
+                    const cellInnerX = colX[col] + 1;
+                    const cellInnerW = colX[col + 1] - cellInnerX;
+                    const cellInnerY = gridTop + row * cellH + 1;
+                    const cellInnerH = cellH - 1;
+                    const ix = cellInnerX + Math.floor((cellInnerW - iconSize) / 2);
+                    const iy = cellInnerY + Math.floor((cellInnerH - iconSize) / 2);
                     makeInvIcon(layerName, ix, iy, invEntries[k].icon, k === invSelected);
                 }
+
+                // Подсказка управления под сеткой для вкладок Леч., Карт. и Ключи
+                let gridHint = "A/D: вкладка  Esc: закрыть";
+                if (invMode === "keys") {
+                    if (keyActionMenu) {
+                        gridHint = "W/S: выбор  E/Enter: ок  Esc: назад";
+                    } else if (invEntries.length > 0) {
+                        gridHint = combineQueue.length > 0
+                            ? "E/Enter: исп./объед.  Esc: сброс"
+                            : "E/Enter: исп./объед.  Esc: закр.";
+                    }
+                } else if (invMode === "supplies" && invEntries.length > 0) {
+                    gridHint = "W/S: выбор  E/Enter: исп.  Esc: закр.";
+                } else if (invMode === "cards" && invEntries.length > 0) {
+                    gridHint = "W/S: выбор  E/Enter: изуч.  Esc: закр.";
+                }
+
+                makeInvText(
+                    layerName, x + 5, y + h - 10, w - 10, 8,
+                    gridHint, colors.hint, INV_UI.hintFontPt, "center"
+                );
             } else if (invEntries.length === 0) {
                 makeInvText(layerName, x + 5, y + 18, w - 10, 12, "Пусто", colors.hint);
             } else if (invMode === "notes") {
-                // Записки: просто список заголовков по центру, без рамок/подсказок снизу (как на макете)
                 invSelected = Math.max(0, Math.min(invSelected, invEntries.length - 1));
-                const start = Math.min(
-                    Math.max(0, invSelected - (maxVisible - 1)),
-                    Math.max(0, invEntries.length - maxVisible)
-                );
-                for (let k = 0; k < maxVisible && start + k < invEntries.length; k++) {
-                    const idx = start + k;
-                    const rowY = y + 18 + k * lineHeight;
+                const maxScroll = Math.max(0, invEntries.length - maxVisible);
+                if (invSelected < notesScroll) notesScroll = invSelected;
+                if (invSelected >= notesScroll + maxVisible) notesScroll = invSelected - maxVisible + 1;
+                notesScroll = Math.max(0, Math.min(notesScroll, maxScroll));
+
+                for (let k = 0; k < maxVisible && notesScroll + k < invEntries.length; k++) {
+                    const idx = notesScroll + k;
+                    const rowY = y + 19 + k * lineHeight;
                     const active = idx === invSelected;
-                    makeInvText(layerName, x + 5, rowY, w - 10, 10, invEntries[idx].label,
-                        active ? colors.select : colors.title, 6, "center");
+                    if (active) makeInvText(layerName, x + 5, rowY, 6, 10, ">", colors.select);
+                    makeInvText(
+                        layerName, x + 12, rowY, w - 17, 10,
+                        invEntries[idx].label,
+                        active ? colors.select : colors.text
+                    );
                 }
+
+                // Счётчик текущей записки и подсказка управления внизу окна
+                const noteFooter = `${invSelected + 1}/${invEntries.length}  W/S: выбор  E/Enter: чит.`;
+                makeInvText(layerName, x + 5, y + h - 9, w - 10, 8, noteFooter, colors.hint, INV_UI.hintFontPt, "center");
             } else {
                 invSelected = Math.max(0, Math.min(invSelected, invEntries.length - 1));
                 const start = Math.min(
@@ -1115,10 +1362,10 @@ export async function start(runtime) {
                 );
                 for (let k = 0; k < maxVisible && start + k < invEntries.length; k++) {
                     const idx = start + k;
-                    const rowY = y + 17 + k * lineHeight;
+                    const rowY = y + 19 + k * lineHeight;
                     const active = idx === invSelected;
-                    if (active) makeInvText(layerName, x + 4, rowY, 6, 10, ">", colors.select);
-                    makeInvText(layerName, x + 11, rowY, w - 15, 10, invEntries[idx].label, active ? colors.select : colors.text);
+                    if (active) makeInvText(layerName, x + 5, rowY, 6, 10, ">", colors.select);
+                    makeInvText(layerName, x + 12, rowY, w - 17, 10, invEntries[idx].label, active ? colors.select : colors.text);
                 }
             }
 
@@ -1126,6 +1373,7 @@ export async function start(runtime) {
             // (или очередь объединения для Ключей). Для Записок нижние окна не рисуются вовсе.
             if (hasIcons) {
                 const sel = invEntries[invSelected] || null;
+                const selTitle = sel ? fitHudLabel(sel.label, INV_HUD.leftW - 8, INV_HUD.fontPt + 1) : "";
 
                 makeInvRect(layerName, INV_HUD.leftX, INV_HUD.y, INV_HUD.leftW, INV_HUD.h, colors.border);
                 makeInvRect(layerName, INV_HUD.leftX + 1, INV_HUD.y + 1, INV_HUD.leftW - 2, INV_HUD.h - 2, colors.bg);
@@ -1133,11 +1381,23 @@ export async function start(runtime) {
                 makeInvRect(layerName, INV_HUD.rightX + 1, INV_HUD.y + 1, INV_HUD.rightW - 2, INV_HUD.h - 2, colors.bg);
 
                 makeInvText(layerName, INV_HUD.leftX + 4, INV_HUD.y + 6, INV_HUD.leftW - 8, 10,
-                    sel ? sel.label : "", colors.title, INV_HUD.fontPt + 1);
+                    selTitle, colors.title, INV_HUD.fontPt + 1);
 
                 if (invMode === "keys") {
-                    makeInvText(layerName, INV_HUD.leftX + 4, INV_HUD.y + 16, INV_HUD.leftW - 8, 9, "- Использовать", colors.text, INV_HUD.fontPt - 1);
-                    makeInvText(layerName, INV_HUD.leftX + 4, INV_HUD.y + 25, INV_HUD.leftW - 8, 9, "- Объединить", colors.text, INV_HUD.fontPt - 1);
+                    const useActive = keyActionMenu && keyActionIndex === 0;
+                    const combineActive = keyActionMenu && keyActionIndex === 1;
+                    makeInvText(
+                        layerName, INV_HUD.leftX + 4, INV_HUD.y + 16, INV_HUD.leftW - 8, 9,
+                        useActive ? "> Использовать" : "- Использовать",
+                        useActive ? colors.select : colors.text,
+                        INV_HUD.fontPt - 1
+                    );
+                    makeInvText(
+                        layerName, INV_HUD.leftX + 4, INV_HUD.y + 25, INV_HUD.leftW - 8, 9,
+                        combineActive ? "> Объединить" : "- Объединить",
+                        combineActive ? colors.select : colors.text,
+                        INV_HUD.fontPt - 1
+                    );
 
                     const queueLabel = combineQueue.length > 0
                         ? combineQueue.map(id => formatItemName(id)).join(", ")
@@ -1152,7 +1412,6 @@ export async function start(runtime) {
                     });
                 }
             } else if (invMode === "notes") {
-                // ничего не рисуем — пусто под окном, как в макете
             } else if (MAIN_TABS.includes(invMode)) {
                 makeInvRect(layerName, INV_HUD.leftX, INV_HUD.y, INV_HUD.leftW, INV_HUD.h, colors.border);
                 makeInvRect(layerName, INV_HUD.leftX + 1, INV_HUD.y + 1, INV_HUD.leftW - 2, INV_HUD.h - 2, colors.bg);
@@ -1170,12 +1429,17 @@ export async function start(runtime) {
             }
         }
 
-        // Открывает окно инвентаря на вкладке СУМКА
+        // Открывает окно инвентаря на вкладке Леч.
         function openInventory() {
             if (isInventoryOpen || isDialogOpen || isDocumentOpen) return;
+            // Приводим уже лежащие в сумке предметы к единому формату
+            for (let i = 0; i < inventory.length; i++) {
+                inventory[i] = normalizeItemId(inventory[i]);
+            }
             isInventoryOpen = true;
             invMode = "supplies";
             invSelected = 0;
+            notesScroll = 0;
             pendingCardId = null;
             pendingSkillId = null;
             pendingMember = null;
@@ -1192,6 +1456,7 @@ export async function start(runtime) {
             if (!isInventoryOpen) return;
             isInventoryOpen = false;
             invMode = "supplies";
+            notesScroll = 0;
             combineQueue = [];
             keys.clear();
             inputCooldown = 0.2;
@@ -1243,12 +1508,55 @@ export async function start(runtime) {
                 return;
             }
 
-            // Добавление/снятие ключевого предмета в очереди объединения
+            // Вкладка ключей: переход в нижнее меню и выполнение Использовать или Объединить
             if (invMode === "keys") {
                 const entry = invEntries[invSelected];
+                if (parseEquipItem(entry.id)) {
+                    pendingEquipId = entry.id;
+                    invMode = "equip_member";
+                    invSelected = 0;
+                    redrawInventory();
+                    return;
+                }
+
+                // Первое нажатие переводит управление в нижнее меню
+                if (!keyActionMenu) {
+                    keyActionMenu = true;
+                    keyActionIndex = 0;
+                    redrawInventory();
+                    return;
+                }
+
+                // Выбран пункт Использовать
+                if (keyActionIndex === 0) {
+                    keyActionMenu = false;
+                    keyActionIndex = 0;
+                    const target = findInteractionTarget();
+                    if (target && target.kind === "object" && target.obj.instVars?.requiredItem !== undefined) {
+                        const required = target.obj.instVars.requiredItem;
+                        const matchesKey = String(required).trim().toLowerCase() === String(entry.id).trim().toLowerCase();
+                        closeInventory();
+                        speaker = "ДЕЙСТВИЕ";
+                        if (matchesKey) {
+                            openDialog(`Доступ разрешен.\nИспользован: ${required}`);
+                            removeObject(target.obj, interactables);
+                        } else {
+                            openDialog(`${entry.label}: не подходит сюда.`);
+                        }
+                        return;
+                    }
+                    closeInventory();
+                    speaker = "ПРЕДМЕТ";
+                    openDialog(`${entry.label}: нельзя использовать здесь.`);
+                    return;
+                }
+
+                // Выбран пункт Объединить: добавляем или убираем ключ из очереди
                 const qIdx = combineQueue.indexOf(entry.id);
                 if (qIdx !== -1) combineQueue.splice(qIdx, 1);
                 else combineQueue.push(entry.id);
+                keyActionMenu = false;
+                keyActionIndex = 0;
                 redrawInventory();
                 return;
             }
@@ -1528,7 +1836,14 @@ export async function start(runtime) {
         // Обрабатывает взаимодействие по клавише E со всеми типами объектов и предметов
         function interact({ kind, obj }) {
             if (kind === "item") {
-                inventory.push(obj.instVars.ItemType);
+                // При подборе приводим имя предмета к единому формату
+                const rawType = obj.instVars?.ItemType ?? obj.instVars?.itemType ?? "";
+                const itemId = normalizeItemId(rawType);
+                if (!itemId) {
+                    console.warn("У объекта Item не заполнена переменная ItemType.");
+                } else {
+                    inventory.push(itemId);
+                }
                 removeObject(obj, items);
                 return;
             }
@@ -2365,11 +2680,23 @@ export async function start(runtime) {
                 const isTabSwitch = (e.code === "ArrowLeft" || e.code === "KeyA" || e.code === "ArrowRight" || e.code === "KeyD") && !e.repeat;
                 if (e.code === INV_KEY && !e.repeat) {
                     closeInventory();
+                } else if (keyActionMenu) {
+                    if (e.code === "Escape") {
+                        keyActionMenu = false;
+                        keyActionIndex = 0;
+                        redrawInventory();
+                    } else if ((isUp(e.code) || isDown(e.code)) && !e.repeat) {
+                        keyActionIndex = keyActionIndex === 0 ? 1 : 0;
+                        redrawInventory();
+                    } else if (isConfirm(e)) {
+                        useSelectedInventoryItem();
+                    }
                 } else if (isTabSwitch && MAIN_TABS.includes(invMode)) {
                     const dir = (e.code === "ArrowRight" || e.code === "KeyD") ? 1 : -1;
                     const i = MAIN_TABS.indexOf(invMode);
                     invMode = MAIN_TABS[(i + dir + MAIN_TABS.length) % MAIN_TABS.length];
                     invSelected = 0;
+                    notesScroll = 0;
                     redrawInventory();
                 } else if (e.code === "Escape") {
                     if (invMode === "keys" && combineQueue.length > 0) {
